@@ -28,7 +28,7 @@ The data files are not included in this repository. Download them and place thes
 5. Report MAE, RMSE, R² on train and test sets; save plots.
 
 ## Run
-
+```bash
 pip install -r requirements.txt
 
 # Version 1: original simulator
@@ -36,8 +36,8 @@ python simulator/solar_simulator.py
 
 # Version 2: prediction model (needs the dataset in data/)
 python solar_prediction.py
-
-Outputs go to results/ (metrics.csv, actual_vs_predicted.png, timeseries.png).
+```
+Outputs go to `results/` (`metrics.csv`, `actual_vs_predicted.png`, `timeseries.png`)
 
 ## Results
 
