@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+# Raw datasets are not committed (download from Kaggle, see README)
+data/*.csv
