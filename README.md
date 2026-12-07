@@ -1,13 +1,3 @@
-The main problem is the Results table. It was pasted without Markdown formatting (tabs instead of `|` separators), so GitHub will show it as plain text and not as a table. I also fixed a few smaller things:
-
-- **Credit for your teammates:** the original minor project was made by five people, but the Authors section named only you. It now credits the original team and says the extension is yours.
-- **Dataset note:** I added a line saying the data files are not included in the repo (they're in `.gitignore`), so visitors know to download them.
-- **Run section:** it now includes the simulator command too.
-- **Extra plot:** I linked `timeseries.png` as well.
-- **Coefficients note:** I added a short line explaining the collinearity point, since someone reading the repo may wonder about the temperature coefficients.
-
-Here is the corrected README. Replace the whole file with it:
-
 ````markdown
 # Solar Power Prediction using Linear Regression
 
