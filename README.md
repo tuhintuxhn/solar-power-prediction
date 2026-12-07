@@ -1,4 +1,4 @@
-````markdown
+
 # Solar Power Prediction using Linear Regression
 
 Predicts the AC power output of a solar plant from weather-sensor data
@@ -10,25 +10,25 @@ Extended from the B.Tech minor project *"Renewable Energy Prediction (Solar/Wind
 simulator. This version uses real plant data and a trained ML model.
 
 ## Repository structure
-- `simulator/solar_simulator.py` – **Version 1:** original minor-project code (formula-based weekly energy simulator with random sunlight hours).
-- `solar_prediction.py` – **Version 2:** extension using real plant data and Linear Regression.
+- simulator/solar_simulator.py – **Version 1:** original minor-project code (formula-based weekly energy simulator with random sunlight hours).
+- solar_prediction.py – **Version 2:** extension using real plant data and Linear Regression.
 
 ## Dataset
 [Solar Power Generation Data (Kaggle)](https://www.kaggle.com/datasets/anikannal/solar-power-generation-data) – Plant 1, India, 15-minute readings over ~34 days.
 
 The data files are not included in this repository. Download them and place these two files in `data/`:
-- `Plant_1_Generation_Data.csv`
-- `Plant_1_Weather_Sensor_Data.csv`
+- Plant_1_Generation_Data.csv
+- Plant_1_Weather_Sensor_Data.csv
 
 ## Method
 1. Merge generation and weather data on timestamp; sum inverter outputs to plant-level AC power.
 2. Keep daytime rows only (irradiation > 0).
 3. Chronological 80/20 train/test split (train on earlier days, test on later days – no data leakage).
-4. Fit `LinearRegression` on: irradiation, ambient temp, module temp, hour of day.
+4. Fit LinearRegression on: irradiation, ambient temp, module temp, hour of day.
 5. Report MAE, RMSE, R² on train and test sets; save plots.
 
 ## Run
-```bash
+
 pip install -r requirements.txt
 
 # Version 1: original simulator
@@ -36,8 +36,8 @@ python simulator/solar_simulator.py
 
 # Version 2: prediction model (needs the dataset in data/)
 python solar_prediction.py
-```
-Outputs go to `results/` (`metrics.csv`, `actual_vs_predicted.png`, `timeseries.png`).
+
+Outputs go to results/ (metrics.csv, actual_vs_predicted.png, timeseries.png).
 
 ## Results
 
