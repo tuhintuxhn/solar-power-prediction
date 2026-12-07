@@ -4,7 +4,7 @@ Solar Power Prediction using Linear Regression
 Predicts AC power output of a solar plant from weather-sensor readings
 (irradiation, ambient temperature, module temperature, hour of day).
 
-Dataset: "Solar Power Generation Data" (Kaggle, Anil Kannan), Plant 1
+Dataset: "Solar Power Generation Data" (Kaggle, Anikannal), Plant 1
   - Plant_1_Generation_Data.csv
   - Plant_1_Weather_Sensor_Data.csv
 Place both files in the data/ folder.
