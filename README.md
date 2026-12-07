@@ -61,4 +61,4 @@ should not be interpreted separately.
 
 ## Authors
 - **Extension (Version 2, ML model):** Tuhin Das – B.Tech Electrical Engineering, Dr.B.C. Roy Engineering College(BCREC)Durgapur
-- **Original minor project (Version 1):** Vikash Kumar Burnwal, Tuhin Das, Tripana Ghosh, Uday Shankar Pridarshi, Tanzeem Hassan, under the supervision of Dr. Shibendu Mahata at Dr.B.C. Roy Engineering College(BCREC)Durgapur
+- **Original minor project (Version 1):** Vikash Kumar Burnwal, Tuhin Das, Tripana Ghosh, Uday Shankar Pridarshi, Tanzeem Hassan, under the supervision of Dr. Shibendu Mahata , Dr.B.C. Roy Engineering College(BCREC)Durgapur
